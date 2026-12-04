@@ -11,7 +11,8 @@ This project focuses on developing an AI-based system for generating Bangla audi
 - `audiobook-latest.ipynb` - Jupyter Notebook
 
 ## Technologies Used
-(- Python
+(
+- Python
 - Natural Language Processing (NLP)
 - Text-to-Speech (TTS)
 - Qwen (Large Language Model)
